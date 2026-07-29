@@ -1,5 +1,5 @@
 variable "resource_group_tags" {
-  type = map(string)
+  type        = map(string)
   description = "Tags to apply to the resource group"
 }
 
